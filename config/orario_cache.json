@@ -753,20 +753,6 @@
       "titolo": "Lezione: Semeiotica applicata alla chirurgia: dal segno obiettivo alla scelta operatoria - Corso Elettivo"
     },
     {
-      "aula": "BO202",
-      "date": "09-12-2026",
-      "docenti": [
-        "R. Tomaiuolo"
-      ],
-      "elettivo": false,
-      "id": "",
-      "ora_fine": "10:30",
-      "ora_inizio": "08:30",
-      "piano": "2 piano",
-      "sede": "BORROMINI",
-      "titolo": "Lezione: Medicina di Laboratorio"
-    },
-    {
       "aula": "VA102",
       "date": "09-12-2026",
       "docenti": [
@@ -779,6 +765,20 @@
       "piano": "1 piano",
       "sede": "VASARI",
       "titolo": "Lezione: Patologia"
+    },
+    {
+      "aula": "VA401",
+      "date": "09-12-2026",
+      "docenti": [
+        "R. Tomaiuolo"
+      ],
+      "elettivo": false,
+      "id": "",
+      "ora_fine": "10:30",
+      "ora_inizio": "08:30",
+      "piano": "4 piano",
+      "sede": "VASARI",
+      "titolo": "Lezione: Medicina di Laboratorio"
     }
   ],
   "10-11-2026": [
@@ -855,20 +855,6 @@
       "titolo": "Lezione: Imaging morfologico e funzionale del sistema nervoso - Corso Elettivo"
     },
     {
-      "aula": "CA101",
-      "date": "10-12-2026",
-      "docenti": [
-        "E. Criscuolo"
-      ],
-      "elettivo": false,
-      "id": "",
-      "ora_fine": "15:30",
-      "ora_inizio": "13:30",
-      "piano": "1 piano",
-      "sede": "CANOVA",
-      "titolo": "Lezione: Microbiologia e Microbiologia Clinica"
-    },
-    {
       "aula": "VA102",
       "date": "10-12-2026",
       "docenti": [
@@ -881,6 +867,20 @@
       "piano": "1 piano",
       "sede": "VASARI",
       "titolo": "Lezione: Patologia"
+    },
+    {
+      "aula": "VA102",
+      "date": "10-12-2026",
+      "docenti": [
+        "E. Criscuolo"
+      ],
+      "elettivo": false,
+      "id": "",
+      "ora_fine": "15:30",
+      "ora_inizio": "13:30",
+      "piano": "1 piano",
+      "sede": "VASARI",
+      "titolo": "Lezione: Microbiologia e Microbiologia Clinica"
     }
   ],
   "11-01-2027": [],
@@ -1357,20 +1357,6 @@
   ],
   "15-12-2026": [
     {
-      "aula": "BO102",
-      "date": "15-12-2026",
-      "docenti": [
-        "G. Banfi"
-      ],
-      "elettivo": false,
-      "id": "",
-      "ora_fine": "10:30",
-      "ora_inizio": "08:30",
-      "piano": "1 piano",
-      "sede": "BORROMINI",
-      "titolo": "Lezione: Medicina di Laboratorio"
-    },
-    {
       "aula": "CA202",
       "date": "15-12-2026",
       "docenti": [
@@ -1383,6 +1369,20 @@
       "piano": "2 piano",
       "sede": "CANOVA",
       "titolo": "Lezione: Ricerche bibliografiche - Corso Elettivo"
+    },
+    {
+      "aula": "VA402",
+      "date": "15-12-2026",
+      "docenti": [
+        "G. Banfi"
+      ],
+      "elettivo": false,
+      "id": "",
+      "ora_fine": "10:30",
+      "ora_inizio": "08:30",
+      "piano": "4 piano",
+      "sede": "VASARI",
+      "titolo": "Lezione: Medicina di Laboratorio"
     },
     {
       "aula": "VA402",
@@ -1446,6 +1446,20 @@
       "titolo": "Lezione: Semeiotica applicata alla chirurgia: dal segno obiettivo alla scelta operatoria - Corso Elettivo"
     },
     {
+      "aula": "BO401",
+      "date": "16-12-2026",
+      "docenti": [
+        "E. Criscuolo"
+      ],
+      "elettivo": false,
+      "id": "",
+      "ora_fine": "17:30",
+      "ora_inizio": "15:30",
+      "piano": "4 piano",
+      "sede": "BORROMINI",
+      "titolo": "Lezione: Microbiologia e Microbiologia Clinica"
+    },
+    {
       "aula": "BO402",
       "date": "16-12-2026",
       "docenti": [
@@ -1472,20 +1486,6 @@
       "piano": "4 piano",
       "sede": "BORROMINI",
       "titolo": "Lezione: Attività professionalizzanti di medicina di laboratorio"
-    },
-    {
-      "aula": "BO402",
-      "date": "16-12-2026",
-      "docenti": [
-        "E. Criscuolo"
-      ],
-      "elettivo": false,
-      "id": "",
-      "ora_fine": "17:30",
-      "ora_inizio": "15:30",
-      "piano": "4 piano",
-      "sede": "BORROMINI",
-      "titolo": "Lezione: Microbiologia e Microbiologia Clinica"
     }
   ],
   "17-11-2026": [
@@ -1562,6 +1562,20 @@
       "titolo": "Lezione: Microbiologia e Microbiologia Clinica"
     },
     {
+      "aula": "CA201",
+      "date": "17-12-2026",
+      "docenti": [
+        "G. Tonon"
+      ],
+      "elettivo": false,
+      "id": "",
+      "ora_fine": "17:30",
+      "ora_inizio": "15:30",
+      "piano": "2 piano",
+      "sede": "CANOVA",
+      "titolo": "Lezione: Patologia"
+    },
+    {
       "aula": "VA102",
       "date": "17-12-2026",
       "docenti": [
@@ -1574,20 +1588,6 @@
       "piano": "1 piano",
       "sede": "VASARI",
       "titolo": "Lezione: Microbiologia e Microbiologia Clinica"
-    },
-    {
-      "aula": "VA402",
-      "date": "17-12-2026",
-      "docenti": [
-        "G. Tonon"
-      ],
-      "elettivo": false,
-      "id": "",
-      "ora_fine": "17:30",
-      "ora_inizio": "15:30",
-      "piano": "4 piano",
-      "sede": "VASARI",
-      "titolo": "Lezione: Patologia"
     }
   ],
   "18-01-2027": [
