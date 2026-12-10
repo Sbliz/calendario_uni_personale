@@ -841,18 +841,18 @@
   ],
   "10-12-2026": [
     {
-      "aula": "BO101",
+      "aula": "VIRT03",
       "date": "10-12-2026",
       "docenti": [
-        "A. Castellano"
+        "F. Cipriani"
       ],
       "elettivo": true,
       "id": "",
-      "ora_fine": "19:30",
-      "ora_inizio": "17:30",
-      "piano": "1 piano",
-      "sede": "BORROMINI",
-      "titolo": "Lezione: Imaging morfologico e funzionale del sistema nervoso - Corso Elettivo"
+      "ora_fine": "13:00",
+      "ora_inizio": "07:00",
+      "piano": "piano terra",
+      "sede": "AULE VIRTUALI",
+      "titolo": "Lezione: Semeiotica applicata alla chirurgia: dal segno obiettivo alla scelta operatoria - Corso Elettivo"
     },
     {
       "aula": "VA102",
