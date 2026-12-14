@@ -332,7 +332,10 @@ def fetch_viola_lessons():
     today = datetime.now(timezone.utc).date()
 
     start_d = date(2026, 9, 21)
-    end_d = date(2027, 1, 23)
+    # Finestra mobile: copre il 1° semestre e, man mano che UniSR pubblica l'orario,
+    # anche il 2° semestre (fino a fine anno accademico), senza modifiche manuali.
+    fine_anno_accademico = date(2027, 7, 31)
+    end_d = max(date(2027, 1, 23), min(today + timedelta(days=150), fine_anno_accademico))
 
     weekdays = []
     curr = start_d
