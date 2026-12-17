@@ -1188,7 +1188,22 @@
     }
   ],
   "13-11-2026": [],
-  "14-01-2027": [],
+  "14-01-2027": [
+    {
+      "aula": "LEONARDO",
+      "date": "14-01-2027",
+      "docenti": [
+        "F. Puccetti"
+      ],
+      "elettivo": true,
+      "id": "",
+      "ora_fine": "17:30",
+      "ora_inizio": "15:30",
+      "piano": "piano terra",
+      "sede": "DIBIT1",
+      "titolo": "Lezione: Ricerche bibliografiche - Corso Elettivo"
+    }
+  ],
   "14-04-2027": [],
   "14-05-2027": [],
   "14-10-2026": [
